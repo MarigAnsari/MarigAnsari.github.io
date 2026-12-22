@@ -1345,3 +1345,11 @@ body.sub .totop svg { transform: none; }
 
 .stats-3 .val { display: flex; align-items: center; gap: 10px; }
 @media (max-width: 999px) { #experience .stats-3 .val { justify-content: center; } }
+
+/* home: Contact button between the highlights strip and Work (own class, so the Work "Show all" script never touches it) */
+.hl-cta { margin: 36px 0 0; text-align: center; }
+.hl-contact { position: relative; overflow: hidden; isolation: isolate; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 26px; border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); font: 600 12.5px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; transition: transform 0.16s var(--ease), background-color 0.15s ease, border-color 0.2s ease; }
+.hl-contact:active { transform: scale(0.97); }
+.hl-contact:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.hl-contact .ar { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: square; transition: transform 200ms var(--ease); }
+@media (hover: hover) { .hl-contact:hover { background: color-mix(in srgb, var(--accent) 86%, var(--ink)); border-color: color-mix(in srgb, var(--accent) 86%, var(--ink)); } .hl-contact:hover .ar { transform: translateY(2px); } }
